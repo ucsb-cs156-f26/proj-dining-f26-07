@@ -6,7 +6,13 @@
 #   repo, owner, repo_name   the repository, e.g. ucsb-cs156/proj-dining
 #   pull_requests            its open pull requests, and what each one touches
 title: Documentation
+# The time of the publish on the index page is in Pacific time.  GitHub Pages
+# builds in UTC; Jekyll sets TZ from this.
+timezone: America/Los_Angeles
 repo: ucsb-cs156-f26/proj-dining-f26-07
 owner: ucsb-cs156-f26
 repo_name: proj-dining-f26-07
 pull_requests: []
+main_workflows: [{"file": "01-gh-pages-pr-table.yml", "name": "01-gh-pages-pr-table: Rebuild table of PRs"}, {"file": "10-backend-unit.yml", "name": "10-backend-unit: Java Unit tests"}, {"file": "11-backend-integration.yml", "name": "11-backend-integration: Java Integration tests"}, {"file": "12-backend-jacoco.yml", "name": "12-backend-jacoco: Java Test Coverage (Jacoco)"}, {"file": "13-backend-incremental-pitest.yml", "name": "13-backend-incremental-pitest: Java Mutation Testing (Pitest, incremental then full)"}, {"file": "15-backend-format.yml", "name": "15-backend-format: Format Java Files"}, {"file": "32-frontend-coverage.yml", "name": "32-frontend-coverage: Frontend Coverage (vite/vitest)"}, {"file": "34-frontend-main-mutation-testing.yml", "name": "34-frontend-main-mutation-testing: Stryker JS Mutation Testing (JavaScript/Jest)"}, {"file": "35-frontend-format.yml", "name": "35-frontend-format: JavaScript format checking"}, {"file": "36-frontend-eslint.yml", "name": "36-frontend-eslint: JavaScript style checking"}, {"file": "37-frontend-storybook-coverage.yml", "name": "37-frontend-storybook-coverage: Report components without stories"}, {"file": "40-check-production-build.yml", "name": "40-check-production-build: Check Production Build (if this fails, deploying to Heroku/Dokku will fail)"}, {"file": "48-tag-docker-image-main.yml", "name": "48-tag-docker-image-main"}, {"file": "53-chromatic-main-branch.yml", "name": "53-chromatic-main-branch: Update chromatic when main branch changes"}, {"file": "56-javadoc-main-branch.yml", "name": "56-javadoc-main-branch: Update javadoc when main branch changes"}]
+closed_pull_requests: [{"author":{"id":"U_kgDOCM7nVA","is_bot":false,"login":"sophia-ismaelucsb","name":""},"closedAt":"2026-11-27T22:23:36Z","number":25,"state":"MERGED","title":"created storyboard for RoleBadge","url":"https://github.com/ucsb-cs156-f26/proj-dining-f26-07/pull/25"}]
+closed_pull_requests_days: 7
